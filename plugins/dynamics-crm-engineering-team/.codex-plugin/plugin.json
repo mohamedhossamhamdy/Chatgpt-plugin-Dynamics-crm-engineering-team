@@ -1,19 +1,43 @@
 {
-  "name": "dynamics-crm-engineering-team",
-  "version": "1.0.0",
-  "description": "A role-based Microsoft Dynamics 365 and Dataverse engineering workflow with scope, architecture, implementation, independent review, testing, and migration assessment.",
-  "author": {
-    "name": "Mohamed Hossam"
-  },
-  "skills": "./skills/",
   "interface": {
-    "displayName": "Dynamics CRM Engineering Team",
-    "shortDescription": "Six-role Dynamics 365 engineering workflow",
-    "longDescription": "Coordinate a grounded, role-based review of Dynamics 365 and Dataverse tasks. Explicitly lock scope, distinguish verified facts from unknowns, avoid invented schema, and provide implementation, review, testing, and migration applicability.",
+    "capabilities": [],
+    "category": "Developer Tools",
+    "composerIcon": "./icon.png",
+    "defaultPrompt": [
+      "Run the Dynamics CRM workflow: scope, architecture, implementation, review, tests and delivery gate.",
+      "Independently review this Dynamics 365 change and return evidence-based findings by severity.",
+      "Assess this Dataverse migration: delta strategy, integrity, recovery, validation and readiness."
+    ],
     "developerName": "Mohamed Hossam",
-    "category": "Developer tools",
-    "capabilities": [
-      "Code"
-    ]
-  }
+    "displayName": "Dynamics CRM Engineering Team",
+    "logo": "./icon.png",
+    "longDescription": "Lead-coordinated six-role Dynamics 365 and Dataverse engineering workflow. Includes scope and acceptance traceability, architecture feasibility/ADR, minimal-diff implementation, independent evidence-based review, test strategy, migration applicability and release gates. Role-based reasoning, not autonomous parallel agents.",
+    "shortDescription": "Dynamics CRM Engineering Team"
+  },
+  "name": "dynamics-crm-engineering-team",
+  "version": "1.2.4",
+  "description": "A coordinated six-role Microsoft Dynamics 365 and Dataverse engineering workflow with scope locking, architecture feasibility, surgical implementation, independent review, test traceability, migration governance and evidence-based delivery gates.",
+  "author": {
+    "name": "Mohamed Hossam",
+    "email": "mohamedhossam07@gmail.com"
+  },
+  "keywords": [
+    "Dynamics 365",
+    "Dataverse",
+    "CRM",
+    "engineering",
+    "architecture",
+    "code review",
+    "migration",
+    "testing",
+    "QA",
+    "scope management",
+    "acceptance criteria",
+    "ALM",
+    "security",
+    "performance",
+    "traceability",
+    "release readiness"
+  ],
+  "skills": "./skills"
 }
