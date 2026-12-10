@@ -15,7 +15,7 @@
     "shortDescription": "Dynamics CRM Engineering Team"
   },
   "name": "dynamics-crm-engineering-team",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "license": "MIT",
   "description": "A coordinated six-role Microsoft Dynamics 365 and Dataverse engineering workflow with scope locking, architecture feasibility, surgical implementation, independent review, test traceability, migration governance and evidence-based delivery gates.",
   "author": {

@@ -1,3 +1,10 @@
+## 1.2.5 — Package cleanup and metadata alignment
+- Added the MIT license file inside the plugin package and declared the license in its manifest.
+- Added the required 512×512 plugin icon at the manifest-referenced path.
+- Removed obsolete/conflicting package metadata and draft privacy/terms files.
+- Unified the marketplace category with the manifests' exact category value.
+- Removed the inaccurate ChatGPT installation section from the plugin README; documentation now reflects Codex CLI usage.
+
 ## 1.2.2 — Final workflow and onboarding alignment
 - Aligned plugin metadata and both manifests to version 1.2.2 while preserving the existing plugin identity, USER scope and PRIVATE audience.
 - Replaced generic starter prompts with end-to-end role workflow, independent review and migration/ETL scenarios.
