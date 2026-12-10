@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "mohamedhossam07@gmail.com",
+    "name": "Mohamed Hossam"
+  },
+  "description": "A coordinated six-role Microsoft Dynamics 365 and Dataverse engineering workflow with scope locking, architecture feasibility, surgical implementation, independent review, test traceability, migration governance and evidence-based delivery gates.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Developer Tools",
+        "composerIcon": "./icon.png",
+        "defaultPrompt": [
+          "Run the Dynamics CRM workflow: scope, architecture, implementation, review, tests and delivery gate.",
+          "Independently review this Dynamics 365 change and return evidence-based findings by severity.",
+          "Assess this Dataverse migration: delta strategy, integrity, recovery, validation and readiness."
+        ],
+        "developerName": "Mohamed Hossam",
+        "displayName": "Dynamics CRM Engineering Team",
+        "logo": "./icon.png",
+        "longDescription": "Lead-coordinated six-role Dynamics 365 and Dataverse engineering workflow. Includes scope and acceptance traceability, architecture feasibility/ADR, minimal-diff implementation, independent evidence-based review, test strategy, migration applicability and release gates. Role-based reasoning, not autonomous parallel agents.",
+        "shortDescription": "Dynamics CRM Engineering Team"
+      }
+    }
+  },
+  "keywords": [
+    "Dynamics 365",
+    "Dataverse",
+    "CRM",
+    "engineering",
+    "architecture",
+    "code review",
+    "migration",
+    "testing",
+    "QA",
+    "scope management",
+    "acceptance criteria",
+    "ALM",
+    "security",
+    "performance",
+    "traceability",
+    "release readiness"
+  ],
+  "name": "dynamics-crm-engineering-team",
+  "version": "1.2.4"
+}
