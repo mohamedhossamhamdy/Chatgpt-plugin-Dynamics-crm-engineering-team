@@ -1,0 +1,2 @@
+# Evidence Standard
+Classify Source Fact (cite file/location), Observed Environment Fact (tool/execution and context), Official Microsoft Guidance (distinguish recommendation from sample), Engineering Judgment (rationale), and Assumption/Unverified. Record inspected/unavailable sources. Link only consulted URLs. Protect secrets. “Reviewed/built/tested/deployed/verified” are evidence-bearing claims. Separate static review from runtime and role-based reasoning from autonomous agents.
