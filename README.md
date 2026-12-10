@@ -23,8 +23,8 @@ A structured, role-based engineering workflow for Microsoft Dynamics 365 and Dat
 - Support: https://mohamedhossamhamdy.github.io/Chatgpt-plugin-Dynamics-crm-engineering-team/support/
 - Terms: https://mohamedhossamhamdy.github.io/Chatgpt-plugin-Dynamics-crm-engineering-team/terms/
 
-## Repository contents and limitations
-This repository currently hosts public information pages and the Pages deployment workflow. It is not the installable plugin package: it currently contains no `plugin.json` manifest, skills source, MCP server, or API service.
+## Installable Codex plugin
+This repository now includes a Codex repo marketplace catalog at `.agents/plugins/marketplace.json` and a skills-based plugin under `plugins/dynamics-crm-engineering-team/`. It does not include an MCP server or API service.
 
 The role-guidance experience works from information provided in the conversation. It has no connection to a Dynamics environment and cannot inspect live Dataverse metadata, deploy code, or change a tenant unless a separately configured integration provides those capabilities.
 
