@@ -1,0 +1,20 @@
+{
+  "name": "dynamics-crm-engineering-team-marketplace",
+  "interface": {
+    "displayName": "Dynamics CRM Engineering Team"
+  },
+  "plugins": [
+    {
+      "name": "dynamics-crm-engineering-team",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dynamics-crm-engineering-team"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer tools"
+    }
+  ]
+}
