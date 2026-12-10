@@ -1,0 +1,19 @@
+{
+  "name": "dynamics-crm-engineering-team",
+  "version": "1.0.0",
+  "description": "A role-based Microsoft Dynamics 365 and Dataverse engineering workflow with scope, architecture, implementation, independent review, testing, and migration assessment.",
+  "author": {
+    "name": "Mohamed Hossam"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Dynamics CRM Engineering Team",
+    "shortDescription": "Six-role Dynamics 365 engineering workflow",
+    "longDescription": "Coordinate a grounded, role-based review of Dynamics 365 and Dataverse tasks. Explicitly lock scope, distinguish verified facts from unknowns, avoid invented schema, and provide implementation, review, testing, and migration applicability.",
+    "developerName": "Mohamed Hossam",
+    "category": "Developer tools",
+    "capabilities": [
+      "Code"
+    ]
+  }
+}
