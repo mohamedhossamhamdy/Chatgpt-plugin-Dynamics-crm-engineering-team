@@ -32,7 +32,6 @@ This release updates the manifests, starter prompts and engineering guidance. Ex
 
 Conversation starter prompts in both manifests are limited to 128 characters. Public Website, Support, Privacy Policy and Terms URLs must be entered in the submission metadata and point to genuinely hosted, accessible pages; included policy drafts are not URLs and must be reviewed and published first. The current package is skills-based. The platform notice that skills-only submissions are not accepted cannot be resolved by ZIP metadata: a functioning MCP server/integration endpoint and its configuration are required if the submission flow demands MCP. Do not enter fabricated URLs or an unavailable endpoint.
 
-
 ## Public listing metadata
 
 - Website: https://mohamedhossamhamdy.github.io/Chatgpt-plugin-Dynamics-crm-engineering-team/
@@ -41,20 +40,3 @@ Conversation starter prompts in both manifests are limited to 128 characters. Pu
 - Terms: https://mohamedhossamhamdy.github.io/Chatgpt-plugin-Dynamics-crm-engineering-team/terms/
 
 The website/support/privacy/terms fields are configured in the submission interface; manifest fields do not substitute for those metadata fields.
-
-
-## User installation (ChatGPT)
-
-This repository is the source mirror; cloning or downloading it does **not** install the plugin into a ChatGPT account.
-
-1. Sign in to ChatGPT on web or desktop with the account where you want to use the plugin.
-2. Open **Plugins** from the ChatGPT sidebar (or the Plugins area in the left navigation).
-3. Browse **Personal** / **Your workspace** and locate **Dynamics CRM Engineering Team** if it has been shared with that account or workspace.
-4. Open its details, review the skills and permissions, then choose **Install plugin** when the option is available.
-5. If it is a private personal plugin owned by another account and does not appear, ask the owner to share it with you or make it available to the intended audience. A GitHub repository URL alone does not grant ChatGPT plugin access.
-6. Start a chat, type **@**, select *Dynamics CRM Engineering Team* under Plugins, and send the task. You can also use the plugin selector/plus menu where supported.
-7. Test with a small prompt first and confirm the expected workflow/skills are invoked.
-
-**Important:** Installation is subject to the user's plan, workspace policy, role permissions and plugin availability. This is a skills-based workflow package; it does not automatically connect to a Dataverse tenant or execute CRM operations. Any required app connection/authentication must be separately configured and authorized.
-
-Official guidance: https://help.openai.com/en/articles/20001256-plugins-in-chatgpt and https://learn.chatgpt.com/docs/build-plugins
